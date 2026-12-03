@@ -3,18 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pasindya Chavindee | IT Undergraduate</title>
+    <title>Pasindya Chavindee | IT Undergraduate | Software QA & Test Automation</title>
+    <meta name="description" content="Portfolio of Pasindya Chavindee: final-year IT undergraduate at SLIIT with experience in software QA, test automation, BSS and fintech operations, and the MERN stack.">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Header/Navigation -->
+    <!-- Header / Navigation -->
     <header>
-        <nav>
-            <a href="#" class="logo">
+        <nav aria-label="Main">
+            <a href="#home" class="logo">
                 <i class="fas fa-code"></i> Pasindya
             </a>
-            <div class="nav-links">
+            <div class="nav-links" id="navLinks">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
@@ -24,22 +26,14 @@
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
             </div>
-            <button class="mobile-menu-btn">
+            <button class="mobile-menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
         </nav>
     </header>
+    <div class="nav-overlay" id="navOverlay"></div>
 
-    <!-- Add tech grid background -->
-    <div class="tech-grid"></div>
-    <div class="tech-particles">
-        <div class="tech-particle"></div>
-        <div class="tech-particle"></div>
-        <div class="tech-particle"></div>
-        <div class="tech-particle"></div>
-        <div class="tech-particle"></div>
-    </div>
-
+    <main>
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
@@ -48,17 +42,17 @@
                 <h1 class="hero-name">Pasindya Chavindee</h1>
                 <div class="hero-title-wrapper">
                     <h2 class="hero-title">
-                        <span class="static-text">IT Undergraduate | </span>
+                        <span class="static-text">IT Undergraduate |</span>
                         <span class="dynamic-text"></span>
                     </h2>
                 </div>
-                <p class="hero-description">I'm a passionate third-year undergraduate at SLIIT with expertise in MERN stack, Kotlin, and mobile development. I thrive on creating innovative solutions to real-world problems.</p>
+                <p class="hero-description">Final-year IT undergraduate at SLIIT with hands-on experience in software quality assurance, test automation, and BSS &amp; fintech operations at Dialog Axiata. I also build full-stack applications with the MERN stack and Spring Boot.</p>
                 <div class="hero-btns">
                     <a href="#contact" class="btn btn-primary">
                         <i class="fas fa-paper-plane"></i> Contact Me
                         <span class="btn-shine"></span>
                     </a>
-                    <a href="images/Pasindya_Chavindee-CV.pdf" download class="btn btn-outline">
+                    <a href="images/M_A_Pasindya_Chavindee-CV.pdf" download class="btn btn-outline">
                         <i class="fas fa-download"></i> Download CV
                         <span class="btn-shine"></span>
                     </a>
@@ -68,1917 +62,1010 @@
                     </a>
                 </div>
                 <div class="hero-social">
-                    <a href="https://www.linkedin.com/in/pasindya-chavindee-00342223a/" target="_blank" class="social-icon">
+                    <a href="https://www.linkedin.com/in/pasindya-chavindee-00342223a/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
-                    <a href="https://github.com/Pasindya" target="_blank" class="social-icon">
+                    <a href="https://github.com/Pasindya" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
                         <i class="fab fa-github"></i>
                     </a>
                 </div>
             </div>
             <div class="hero-image-wrapper">
                 <div class="hero-image">
-                    <img src="images/mypic2.jpg" alt="Developer working" loading="eager">
+                    <img src="images/mypic2.jpg" alt="Pasindya Chavindee" loading="eager">
                     <div class="image-shine"></div>
-                </div>
-                <div class="floating-elements">
-                    <div class="floating-element tech-icon"><i class="fab fa-react"></i></div>
-                    <div class="floating-element tech-icon"><i class="fab fa-node-js"></i></div>
-                    <div class="floating-element tech-icon"><i class="fab fa-android"></i></div>
-                    <div class="floating-element tech-icon"><i class="fab fa-java"></i></div>
                 </div>
             </div>
         </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <div class="arrow">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="mouse"><div class="wheel"></div></div>
+            <div class="arrow"><span></span><span></span><span></span></div>
         </div>
     </section>
 
-    <!-- Add tech decorations to hero section -->
-    <div class="tech-decoration tech-decoration-1"></div>
-    <div class="tech-decoration tech-decoration-2"></div>
-
     <!-- About Section -->
-    <section id="about" class="section reveal">
-        <div class="section-title">
-            <h2>About Me</h2>
-        </div>
-        <div class="about-content glass-card">
-            <div class="about-text">
-                <h3>Information Technology Undergraduate at SLIIT</h3>
-                <p>I am a 22-year-old, self-motivated third-year undergraduate student at the Sri Lanka Institute of Information Technology (SLIIT), pursuing a degree in Information Technology. I have a solid foundation in software development and mobile application design, with proficiency in Kotlin, Android Studio, and the MERN stack.</p>
-                <p>My experience includes developing various web and mobile applications, showcasing strong project management, leadership, and team collaboration skills. I am passionate about leveraging technical expertise to solve real-world problems and thrive on creating innovative solutions to make a positive impact.</p>
-                
-                <div class="personal-info">
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <span>pasindyachavindi13@gmail.com</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-phone"></i>
-                        <span>0712174880</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>No.08.Pubudupura, Bandaragama</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-birthday-cake"></i>
-                        <span>July 13, 2002</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-id-card"></i>
-                        <span>200269502080</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-flag"></i>
-                        <span>Sri Lankan</span>
+    <section id="about" class="section section-alt reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+            </div>
+            <div class="about-content glass-card">
+                <div class="about-text">
+                    <h3>Information Technology Undergraduate at SLIIT</h3>
+                    <p>I am a final-year B.Sc. (Hons) Information Technology undergraduate at the Sri Lanka Institute of Information Technology (SLIIT) with hands-on experience in software quality assurance at Sri Lanka Telecom and BSS &amp; fintech operations at Dialog Axiata.</p>
+                    <p>I design test cases and run API, UI and performance testing with Postman, Rest Assured, Selenium, Playwright, Appium and JMeter. In operations I monitor provisioning, OCS and RBM servers on Linux/UNIX, resolve incidents within SLA, perform root-cause analysis and manage Jira tickets.</p>
+                    <p>I have led two MERN-stack team projects and am completing a final-year research project on explainable AI for glaucoma detection. I am seeking a Software QA Engineer role where I can apply my testing, automation and troubleshooting skills.</p>
+
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>pasindyachavindi13@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <span>0712174880</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bandaragama, Sri Lanka</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-flag"></i>
+                            <span>Sri Lankan</span>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="about-image">
-                <img src="images/myprofilr.jpg" alt="Pasindya Chavindee" loading="lazy">
             </div>
         </div>
     </section>
 
     <!-- Skills Section -->
     <section id="skills" class="section reveal">
-        <div class="section-title">
-            <h2>My Skills</h2>
-        </div>
-        <div class="tech-decoration tech-decoration-1"></div>
-        <div class="tech-decoration tech-decoration-2"></div>
-        <div class="skills-container glass-card">
-            <div class="skills-category">
-                <h3><i class="fas fa-laptop-code"></i> Technical Skills</h3>
-                <div class="skills-list">
-                    <div class="skill-item">
-                        <i class="fab fa-react skill-icon"></i>
-                        <span>MERN Stack</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-postman skill-icon"></i>
-                        <span>Postman</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-tachometer-alt skill-icon"></i>
-                        <span>Jmeter</span>
-                    </div>
+        <div class="container">
+            <div class="section-title">
+                <h2>My Skills</h2>
+            </div>
+            <div class="skills-container">
 
-                    <div class="skill-item">
-                        <i class="fab fa-android skill-icon"></i>
-                        <span>Kotlin</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-git-alt skill-icon"></i>
-                        <span>Version Controlling</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-php skill-icon"></i>
-                        <span>PHP</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-database skill-icon"></i>
-                        <span>MySQL/MongoDB</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-java skill-icon"></i>
-                        <span>Java</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-python skill-icon"></i>
-                        <span>Python</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-html5 skill-icon"></i>
-                        <span>HTML5</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-css3-alt skill-icon"></i>
-                        <span>CSS3</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-code skill-icon"></i>
-                        <span>C/C++</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-java skill-icon"></i>
-                        <i class="fas fa-leaf  skill-icon"></i> 
-                        <span>Springboot</span>
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-vial"></i> Software Testing &amp; QA</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fas fa-list-check skill-icon"></i><span>Test case design</span></div>
+                        <div class="skill-item"><i class="fas fa-plug skill-icon"></i><span>API testing</span></div>
+                        <div class="skill-item"><i class="fas fa-window-maximize skill-icon"></i><span>UI testing</span></div>
+                        <div class="skill-item"><i class="fas fa-gauge-high skill-icon"></i><span>Performance testing</span></div>
                     </div>
                 </div>
-            </div>
-            
-            <div class="skills-category">
-                <h3><i class="fas fa-user-tie"></i> Soft Skills</h3>
-                <div class="skills-list">
-                    <div class="skill-item">
-                        <i class="fas fa-brain skill-icon"></i>
-                        <span>Self Learning</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-lightbulb skill-icon"></i>
-                        <span>Creativity</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-users skill-icon"></i>
-                        <span>Teamwork</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-clock skill-icon"></i>
-                        <span>Time Management</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-flag skill-icon"></i>
-                        <span>Leadership</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-comments skill-icon"></i>
-                        <span>Effective Communication</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-search skill-icon"></i>
-                        <span>Critical Thinking</span>
+
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-robot"></i> Automation &amp; Testing Tools</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fas fa-vial-circle-check skill-icon"></i><span>Selenium</span></div>
+                        <div class="skill-item"><i class="fas fa-masks-theater skill-icon"></i><span>Playwright</span></div>
+                        <div class="skill-item"><i class="fas fa-mobile-screen skill-icon"></i><span>Appium</span></div>
+                        <div class="skill-item"><i class="fas fa-circle-check skill-icon"></i><span>Rest Assured</span></div>
+                        <div class="skill-item"><i class="fas fa-gauge-high skill-icon"></i><span>JMeter</span></div>
+                        <div class="skill-item"><i class="fab fa-postman skill-icon"></i><span>Postman</span></div>
                     </div>
                 </div>
-            </div>
-            
-            <div class="skills-category">
-                <h3><i class="fas fa-language"></i> Languages</h3>
-                <div class="skills-list">
-                    <div class="skill-item">
-                        <i class="fas fa-globe skill-icon"></i>
-                        <span>English (Fluent)</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-globe skill-icon"></i>
-                        <span>Sinhala (Fluent)</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-globe skill-icon"></i>
-                        <span>Tamil (Intermediate)</span>
+
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fab fa-java skill-icon"></i><span>Java</span></div>
+                        <div class="skill-item"><i class="fab fa-python skill-icon"></i><span>Python</span></div>
+                        <div class="skill-item"><i class="fab fa-js skill-icon"></i><span>JavaScript</span></div>
+                        <div class="skill-item"><i class="fab fa-android skill-icon"></i><span>Kotlin</span></div>
+                        <div class="skill-item"><i class="fas fa-code skill-icon"></i><span>C / C++</span></div>
+                        <div class="skill-item"><i class="fas fa-chart-line skill-icon"></i><span>R</span></div>
+                        <div class="skill-item"><i class="fab fa-php skill-icon"></i><span>PHP</span></div>
                     </div>
                 </div>
+
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-laptop-code"></i> Web &amp; Frameworks</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fab fa-react skill-icon"></i><span>MERN Stack (MongoDB, Express.js, React, Node.js)</span></div>
+                        <div class="skill-item"><i class="fas fa-leaf skill-icon"></i><span>Spring Boot</span></div>
+                        <div class="skill-item"><i class="fab fa-html5 skill-icon"></i><span>HTML5</span></div>
+                        <div class="skill-item"><i class="fab fa-css3-alt skill-icon"></i><span>CSS3</span></div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fas fa-database skill-icon"></i><span>MySQL</span></div>
+                        <div class="skill-item"><i class="fas fa-database skill-icon"></i><span>MongoDB</span></div>
+                        <div class="skill-item"><i class="fas fa-database skill-icon"></i><span>Oracle SQL</span></div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-toolbox"></i> Tools &amp; Platforms</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fab fa-linux skill-icon"></i><span>Linux / UNIX</span></div>
+                        <div class="skill-item"><i class="fab fa-git-alt skill-icon"></i><span>Git</span></div>
+                        <div class="skill-item"><i class="fab fa-github skill-icon"></i><span>GitHub</span></div>
+                        <div class="skill-item"><i class="fas fa-bug skill-icon"></i><span>Jira</span></div>
+                        <div class="skill-item"><i class="fas fa-terminal skill-icon"></i><span>VS Code</span></div>
+                        <div class="skill-item"><i class="fas fa-terminal skill-icon"></i><span>IntelliJ IDEA</span></div>
+                        <div class="skill-item"><i class="fab fa-android skill-icon"></i><span>Android Studio</span></div>
+                        <div class="skill-item"><i class="fas fa-chart-pie skill-icon"></i><span>Power BI</span></div>
+                        <div class="skill-item"><i class="fab fa-figma skill-icon"></i><span>Figma</span></div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-server"></i> IT Operations &amp; Troubleshooting</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fas fa-building-columns skill-icon"></i><span>BSS &amp; fintech operations</span></div>
+                        <div class="skill-item"><i class="fas fa-tower-cell skill-icon"></i><span>Provisioning (GSM, fixed-line, DTV)</span></div>
+                        <div class="skill-item"><i class="fas fa-server skill-icon"></i><span>OCS &amp; RBM server monitoring</span></div>
+                        <div class="skill-item"><i class="fas fa-magnifying-glass-chart skill-icon"></i><span>Incident root-cause analysis</span></div>
+                        <div class="skill-item"><i class="fas fa-stopwatch skill-icon"></i><span>SLA-based issue resolution</span></div>
+                        <div class="skill-item"><i class="fas fa-right-left skill-icon"></i><span>Transaction validation</span></div>
+                        <div class="skill-item"><i class="fas fa-ticket skill-icon"></i><span>Service ticket management</span></div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-user-tie"></i> Soft Skills</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fas fa-users skill-icon"></i><span>Teamwork</span></div>
+                        <div class="skill-item"><i class="fas fa-flag skill-icon"></i><span>Leadership</span></div>
+                        <div class="skill-item"><i class="fas fa-comments skill-icon"></i><span>Communication</span></div>
+                        <div class="skill-item"><i class="fas fa-diagram-project skill-icon"></i><span>Project management</span></div>
+                        <div class="skill-item"><i class="fas fa-brain skill-icon"></i><span>Self-learning</span></div>
+                        <div class="skill-item"><i class="fas fa-clock skill-icon"></i><span>Time management</span></div>
+                        <div class="skill-item"><i class="fas fa-lightbulb skill-icon"></i><span>Creativity</span></div>
+                        <div class="skill-item"><i class="fas fa-search skill-icon"></i><span>Critical thinking</span></div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card">
+                    <h3><i class="fas fa-language"></i> Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><i class="fas fa-globe skill-icon"></i><span>English (Fluent)</span></div>
+                        <div class="skill-item"><i class="fas fa-globe skill-icon"></i><span>Sinhala (Fluent)</span></div>
+                        <div class="skill-item"><i class="fas fa-globe skill-icon"></i><span>Tamil (Intermediate)</span></div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
     <!-- Projects Section -->
-    <section id="projects" class="section reveal">
-        <div class="section-title">
-            <h2>My Projects</h2>
-        </div>
-        <div class="tech-decoration tech-decoration-1"></div>
-        <div class="tech-decoration tech-decoration-2"></div>
-        <div class="projects-grid">
-            <a href="https://github.com/Pasindya/QA-Knowledge-Sharing-Documents" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/test.jpg" alt="Travel App Project" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>QA documents</h3>
-                        <span class="project-date"></span>
-                        <p>A collection of QA-focused presentations and documents I created and delivered during my internship at Sri Lanka Telecom. Covers practical topics in software testing, automation, and QA best practices.</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </a>
-            <a href="https://github.com/Pasindya/ITPM-Project-MernStack" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/traveltrails.png" alt="Travel App Project" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Traveling web app</h3>
-                        <span class="project-date">FEB 2025 - JUL 2025</span>
-                        <p>Group project under ITPM module where I served as the group leader. We implemented this project using MERN Stack.</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </a>
+    <section id="projects" class="section section-alt reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Projects</h2>
+            </div>
+            <div class="projects-grid">
 
-            <a href="https://github.com/Pasindya/Cook-Book" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/chef.png" alt="Chef App Project" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Skill Sharing WebApp</h3>
-                        <span class="project-date">MAR 2025 - JULY 2025 </span>
-                        <p>Group project under PAF module where I served as the group leader. We implemented this project using SpringBoot + React vite using mongodb.</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
+                <!-- NEW: Final-year research project -->
+                <a href="https://github.com/Pasindya/R26-IT-043" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image placeholder">
+                            <span class="project-badge">Final-Year Research</span>
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Explainable Glaucoma Detection &amp; Risk Assessment System</h3>
+                            <span class="project-date">FEB 2026 - NOV 2026</span>
+                            <p>Final-year research project at SLIIT. An AI-based system that detects glaucoma and assesses risk from retinal fundus images, using Explainable AI techniques (Grad-CAM heatmaps) to give interpretable visual explanations for model predictions.</p>
+                            <div class="project-tags"><span>Explainable AI</span><span>Grad-CAM</span><span>Deep Learning</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-            <a href="https://github.com/Pasindya/Surfing-Project-MERN-" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/surf.png" alt="Surfing School Project" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Surfing School Management System</h3>
-                        <span class="project-date">SEP 2024 - OCT 2024</span>
-                        <p>Group project under ITP module where I served as the group leader. We implemented this project using MERN Stack.</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
+                <a href="https://github.com/Pasindya/QA-Knowledge-Sharing-Documents" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/test.jpg" alt="QA documents project" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>QA Documents</h3>
+                            <span class="project-date">2025</span>
+                            <p>A collection of QA-focused presentations and documents I created and delivered during my internship at Sri Lanka Telecom. Covers practical topics in software testing, automation, and QA best practices.</p>
+                            <div class="project-tags"><span>Software Testing</span><span>Automation</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-            <a href="https://github.com/Pasindya/WeatherApp" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/weather.png" alt="Weather Dashboard Project" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Weather Dashboard</h3>
-                        <span class="project-date">DEC 2024</span>
-                        <p>A Simple weather app dashboard using HTML,CSS & JavaScript</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
+                <a href="https://github.com/Pasindya/ITPM-Project-MernStack" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/traveltrails.png" alt="Travel Trails web application" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Travel Trails: Travel Web Application</h3>
+                            <span class="project-date">MAR 2025 - MAY 2025</span>
+                            <p>Group project (ITPM module). I led the project team as group leader and developed the package and hotel booking module.</p>
+                            <div class="project-tags"><span>MongoDB</span><span>Express.js</span><span>React</span><span>Node.js</span><span>REST APIs</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-            <a href="https://github.com/Pasindya/Pasindya-portfolio" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/portfolio.png" alt="Portfolio Project" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Portfolio Website</h3>
-                        <span class="project-date">NOV 2024</span>
-                        <p>A responsive personal portfolio built using React and Tailwind CSS.</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
+                <a href="https://github.com/Pasindya/Surfing-Project-MERN-" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/surf.png" alt="Surfing School Management System" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Surfing School Management System</h3>
+                            <span class="project-date">MAR 2025 - MAY 2025</span>
+                            <p>Group project (ITP module). I led the project team as group leader and developed the lesson management function.</p>
+                            <div class="project-tags"><span>MongoDB</span><span>Express.js</span><span>React</span><span>Node.js</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-            <a href="https://www.figma.com/design/iHa5FzJyPwK6V7EA3GNzer/event-planner?node-id=0-1&t=D4bKXNZSua9QeB9a-1" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/event (1).png" alt="Event Booking UI" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Event booking dashboard UI design</h3>
-                        <span class="project-date">NOV 2024</span>
-                        <p>A Simple UI design for event booking website using figma</p>
-                        <div class="project-links">
-                            <span class="figma-link">
-                                <i class="fab fa-figma"></i> View on Figma
-                            </span>
+                <a href="https://github.com/Pasindya/Cook-Book" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/chef.png" alt="Skill Sharing web app" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Skill Sharing WebApp</h3>
+                            <span class="project-date">MAR 2025 - MAY 2025</span>
+                            <p>Group project (PAF module) where I served as group leader. Built with Spring Boot, React (Vite) and MongoDB. I implemented the recipe management function.</p>
+                            <div class="project-tags"><span>Spring Boot</span><span>React</span><span>MongoDB</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-            <a href="https://www.figma.com/design/PANgMymwKd73EopJmQgTKt/Visit-Sri-Lanka?t=E2CJZVkctEZiM2if-1" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/sl.png" alt="Travel Agency UI" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>UI Design for Travel Agency Website</h3>
-                        <span class="project-date">DEC 2024</span>
-                        <p>Interactive web design using Figma.</p>
-                        <div class="project-links">
-                            <span class="figma-link">
-                                <i class="fab fa-figma"></i> View on Figma
-                            </span>
+                <a href="https://github.com/Pasindya/MyTaskSchedulerApp" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/task.png" alt="Task Scheduler App" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Task Scheduler App</h3>
+                            <span class="project-date">SEP 2024</span>
+                            <p>Individual project (MAD module) built with Kotlin and Shared Preferences, with full CRUD operations.</p>
+                            <div class="project-tags"><span>Kotlin</span><span>Android</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-             <a href="https://www.figma.com/design/RVFwKBo0Hd6hLClaDkabHv/pizza?node-id=199-239&t=5Z7FcytGZjhcrf60-1" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/pizzao.png" alt="Pizza odering mobile app UI" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>UI Design for Pizza odering UI</h3>
-                        <span class="project-date">DEC 2023</span>
-                        <p>Interactive web design using Figma.</p>
-                        <div class="project-links">
-                            <span class="figma-link">
-                                <i class="fab fa-figma"></i> View on Figma
-                            </span>
+                <a href="https://github.com/Pasindya/WeatherApp" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/weather.png" alt="Weather Dashboard" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Weather Dashboard</h3>
+                            <span class="project-date">DEC 2024</span>
+                            <p>A simple weather app dashboard built with HTML, CSS and JavaScript.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-            <a href="https://github.com/Pasindya/MyTaskSchedulerApp" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/task.png" alt="Task Scheduler App" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Task Scheduler App</h3>
-                        <span class="project-date">SEP 2024 - SEP 2024</span>
-                        <p>Individual project implemented under MAD module. Built using Kotlin language & Shared Preferences with full CRUD operations.</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
+                <a href="https://github.com/Pasindya/Pasindya-portfolio" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/portfolio.png" alt="Portfolio website" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Portfolio Website</h3>
+                            <span class="project-date">NOV 2024</span>
+                            <p>A responsive personal portfolio built using React and Tailwind CSS.</p>
+                            <div class="project-tags"><span>React</span><span>Tailwind CSS</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-            <a href="https://github.com/Pasindya/Online-stock-management-system" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/stock.png" alt="Stock Management System" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Online Stock Management System</h3>
-                        <span class="project-date">SEP 2023 - AUG 2023</span>
-                        <p>Group project under OOP module where I implemented the Support function using Java & MySQL.</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
+                <a href="https://github.com/Pasindya/Online-stock-management-system" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/stock.png" alt="Online Stock Management System" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Online Stock Management System</h3>
+                            <span class="project-date">2023</span>
+                            <p>Group project (OOP module) where I implemented the Support function using Java and MySQL.</p>
+                            <div class="project-tags"><span>Java</span><span>MySQL</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
 
-            <a href="https://github.com/Pasindya/Parking-System" target="_blank" rel="noopener noreferrer" class="project-link">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/park.png" alt="Parking System" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Online Parking System</h3>
-                        <span class="project-date">SEP 2023 - AUG 2023</span>
-                        <p>Group project where I implemented CRUD operations for the Support page using PHP.</p>
-                        <div class="project-links">
-                            <span class="github-link">
-                                <i class="fab fa-github"></i> View on GitHub
-                            </span>
+                <a href="https://github.com/Pasindya/Parking-System" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/park.png" alt="Online Parking System" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Online Parking System</h3>
+                            <span class="project-date">2023</span>
+                            <p>Group project where I implemented CRUD operations for the Support page using PHP.</p>
+                            <div class="project-tags"><span>PHP</span><span>CRUD</span></div>
+                            <div class="project-links">
+                                <span class="github-link"><i class="fab fa-github"></i> View on GitHub</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
+
+                <a href="https://www.figma.com/design/iHa5FzJyPwK6V7EA3GNzer/event-planner?node-id=0-1&t=D4bKXNZSua9QeB9a-1" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/event (1).png" alt="Event booking dashboard UI" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Event Booking Dashboard UI Design</h3>
+                            <span class="project-date">NOV 2024</span>
+                            <p>A simple UI design for an event booking website, made in Figma.</p>
+                            <div class="project-tags"><span>Figma</span><span>UI/UX</span></div>
+                            <div class="project-links">
+                                <span class="figma-link"><i class="fab fa-figma"></i> View on Figma</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.figma.com/design/PANgMymwKd73EopJmQgTKt/Visit-Sri-Lanka?t=E2CJZVkctEZiM2if-1" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/sl.png" alt="Travel agency website UI" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>UI Design for Travel Agency Website</h3>
+                            <span class="project-date">DEC 2024</span>
+                            <p>Interactive web design for a Sri Lanka travel agency, made in Figma.</p>
+                            <div class="project-tags"><span>Figma</span><span>UI/UX</span></div>
+                            <div class="project-links">
+                                <span class="figma-link"><i class="fab fa-figma"></i> View on Figma</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.figma.com/design/RVFwKBo0Hd6hLClaDkabHv/pizza?node-id=199-239&t=5Z7FcytGZjhcrf60-1" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="images/pizzao.png" alt="Pizza ordering app UI" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>UI Design for Pizza Ordering App</h3>
+                            <span class="project-date">DEC 2023</span>
+                            <p>Interactive mobile ordering design, made in Figma.</p>
+                            <div class="project-tags"><span>Figma</span><span>Mobile UI</span></div>
+                            <div class="project-links">
+                                <span class="figma-link"><i class="fab fa-figma"></i> View on Figma</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
         </div>
     </section>
 
-   
-   
     <!-- Certificates Section -->
-<section id="certificates" class="section reveal">
-    <div class="section-title">
-        <h2>My Certificates</h2>
-    </div>
-    <div class="tech-decoration tech-decoration-1"></div>
-    <div class="tech-decoration tech-decoration-2"></div>
-    <div class="certificates-container">
-
-<!-- Certificate 1 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/hnd.jpg" alt="HND Certificate" class="certificate-img" loading="lazy">
+    <section id="certificates" class="section reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Certificates</h2>
             </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">Higher Diploma in Information Technology</h3>
-                    <span class="certificate-date">Jan 2025</span>
+            <div class="certificates-container">
+
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/hnd.jpg" alt="Higher Diploma certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Higher Diploma in Information Technology</h3>
+                            <span class="certificate-date">2024</span>
+                        </div>
+                        <p class="certificate-issuer">SLIIT</p>
+                        <p class="certificate-description">Information Technology</p>
+                        <a href="https://www.linkedin.com/in/pasindya-chavindee-00342223a/details/certifications/1752254055056/single-media-viewer/?profileId=ACoAADuBv4MBGK6kKvzbG5VdkovCfMK_ujJ987k" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
                 </div>
-                <p class="certificate-issuer">SLIIT</p>
-                <p class="certificate-description">Information Technology</p>
-                <a href="https://www.linkedin.com/in/pasindya-chavindee-00342223a/details/certifications/1752254055056/single-media-viewer/?profileId=ACoAADuBv4MBGK6kKvzbG5VdkovCfMK_ujJ987k" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-
-
-        <!-- Certificate 1 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/qa.png" alt="QA Certificate" class="certificate-img" loading="lazy">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">Basics of Software Quality Assurance</h3>
-                    <span class="certificate-date">Jan 2025</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/qa.png" alt="Basics of Software Quality Assurance certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Basics of Software Quality Assurance</h3>
+                            <span class="certificate-date">Jan 2025</span>
+                        </div>
+                        <p class="certificate-issuer">MindLuster</p>
+                        <p class="certificate-description">Software Quality Assurance.</p>
+                        <a href="https://www.mindluster.com/storage/cer/836c38dd.jpg" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
                 </div>
-                <p class="certificate-issuer">MindLuster</p>
-                <p class="certificate-description">Software Quality Assurance.</p>
-                <a href="https://www.mindluster.com/storage/cer/836c38dd.jpg" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/image.png" alt="English for IT Certificate" class="certificate-img" loading="lazy">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">Software Testing /QA</h3>
-                    <span class="certificate-date">Jan 2025</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/image.png" alt="Software Testing / QA certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Software Testing / QA</h3>
+                            <span class="certificate-date">Jan 2025</span>
+                        </div>
+                        <p class="certificate-issuer">LinkedIn</p>
+                        <p class="certificate-description">Software Quality Assurance.</p>
+                        <a href="https://www.linkedin.com/learning/certificates/9a3a921e8421508b6e669163aa579285267ae92a2e1ca00630033d06d7012544?trk=share_certificate" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
                 </div>
-                <p class="certificate-issuer">LinkedIn</p>
-                <p class="certificate-description">Software Quality Assurance.</p>
-                <a href="https://www.linkedin.com/learning/certificates/9a3a921e8421508b6e669163aa579285267ae92a2e1ca00630033d06d7012544?trk=share_certificate" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/api.jpg" alt="English for IT Certificate" class="certificate-img" loading="lazy">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">API testing using postman</h3>
-                    <span class="certificate-date">Jan 2025</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/api.jpg" alt="API testing using Postman certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">API Testing using Postman</h3>
+                            <span class="certificate-date">Jan 2025</span>
+                        </div>
+                        <p class="certificate-issuer">MindLuster</p>
+                        <p class="certificate-description">API Testing</p>
+                        <a href="https://www.mindluster.com/student/certificate/07bd70ec" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
                 </div>
-                <p class="certificate-issuer">MindLuster</p>
-                <p class="certificate-description">API Testing</p>
-                <a href="https://www.mindluster.com/student/certificate/07bd70ec" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-
-
-    
-        <!-- Certificate 1 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/cisco.png" alt="English for IT Certificate" class="certificate-img" loading="lazy">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">English for IT</h3>
-                    <span class="certificate-date">Nov 2024</span>
+                <!-- NEW: certificates listed on the latest CV -->
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image no-img"><i class="fas fa-vial-circle-check"></i></div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Quality Assurance (QA): Techniques and Methodologies</h3>
+                        </div>
+                        <p class="certificate-issuer">Alison</p>
+                        <p class="certificate-description">QA techniques and testing methodologies.</p>
+                    </div>
                 </div>
-                <p class="certificate-issuer">Cisco</p>
-                <p class="certificate-description">Certification in technical English for IT professionals.</p>
-                <a href="https://www.credly.com/badges/71ebb84f-a353-4dbf-ab66-fb3c42f4d321" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-        <!-- Certificate 2 -->
-        
-
-        <!-- Certificate 3 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/dpfigma.png" alt="Figma Certificate" class="certificate-img" loading="lazy">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">Figma</h3>
-                    <span class="certificate-date">Dec 2024</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image no-img"><i class="fab fa-aws"></i></div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">AWS for Beginners</h3>
+                        </div>
+                        <p class="certificate-issuer">Simplilearn</p>
+                        <p class="certificate-description">Introduction to Amazon Web Services and cloud computing.</p>
+                    </div>
                 </div>
-                <p class="certificate-issuer">DP Education</p>
-                <p class="certificate-description">UI/UX design using Figma tool for creating prototypes and designs.</p>
-                <a href="https://olympus.mygreatlearning.com/courses/12761/certificate" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-        <!-- Certificate 4 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/ui.png" alt="UI/UX Beginner Certificate" class="certificate-img">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">UI/UX Beginner</h3>
-                    <span class="certificate-date">Nov 2024</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image no-img"><i class="fas fa-database"></i></div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">SQL Intermediate Practice</h3>
+                        </div>
+                        <p class="certificate-issuer">LinkedIn</p>
+                        <p class="certificate-description">Intermediate SQL queries and practice.</p>
+                    </div>
                 </div>
-                <p class="certificate-issuer">Great Learning</p>
-                <p class="certificate-description">Introduction to user interface and user experience design principles.</p>
-                <a href="https://olympus.mygreatlearning.com/courses/55928/certificate" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-        <!-- Certificate 5 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/mora.png" alt="Web Design Certificate" class="certificate-img">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">Web Design For Beginners</h3>
-                    <span class="certificate-date">Nov 2023</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image no-img"><i class="fas fa-arrows-spin"></i></div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Agile Project Management</h3>
+                        </div>
+                        <p class="certificate-issuer">HP LIFE</p>
+                        <p class="certificate-description">Agile principles and project management practices.</p>
+                    </div>
                 </div>
-                <p class="certificate-issuer">University of Moratuwa</p>
-                <p class="certificate-description">Fundamentals of web design including HTML, CSS and basic principles.</p>
-                <a href="#" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-        <!-- Certificate 6 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/mern.png" alt="MERN Certificate" class="certificate-img">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">Introduction to MERN</h3>
-                    <span class="certificate-date">Dec 2023</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image no-img"><i class="fab fa-git-alt"></i></div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Git &amp; GitHub Crash Course</h3>
+                        </div>
+                        <p class="certificate-issuer">Udemy</p>
+                        <p class="certificate-description">Version control with Git and GitHub.</p>
+                    </div>
                 </div>
-                <p class="certificate-issuer">Simplilearn</p>
-                <p class="certificate-description">Introduction to MongoDB, Express, React, and Node.js stack.</p>
-                <a href="https://simpli-web.app.link/e/ku4tqhr2fPb" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-        <!-- Certificate 7 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/java.png" alt="Java Programming Certificate" class="certificate-img">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">Java Programming</h3>
-                    <span class="certificate-date">Nov 2024</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image no-img"><i class="fas fa-laptop-code"></i></div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Frontend Development</h3>
+                        </div>
+                        <p class="certificate-issuer">Great Learning</p>
+                        <p class="certificate-description">Front-end web development fundamentals.</p>
+                    </div>
                 </div>
-                <p class="certificate-issuer">Great Learning</p>
-                <p class="certificate-description">Comprehensive Java programming course covering OOP concepts.</p>
-                <a href="https://olympus.mygreatlearning.com/courses/12385/certificate" target="_blank" rel="noopener noreferrer" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
 
-        <!-- Certificate 8 -->
-        <div class="glass-card certificate-card">
-            <div class="certificate-image">
-                <img src="images/python.png" alt="Python Certificate" class="certificate-img">
-            </div>
-            <div class="certificate-content">
-                <div class="certificate-header">
-                    <h3 class="certificate-title">Python for beginners</h3>
-                    <span class="certificate-date">Dec 2024</span>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/cisco.png" alt="English for IT certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">English for IT 1</h3>
+                            <span class="certificate-date">Nov 2024</span>
+                        </div>
+                        <p class="certificate-issuer">Cisco</p>
+                        <p class="certificate-description">Technical English for IT professionals.</p>
+                        <a href="https://www.credly.com/badges/71ebb84f-a353-4dbf-ab66-fb3c42f4d321" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
                 </div>
-                <p class="certificate-issuer">University of Moratuwa</p>
-                <p class="certificate-description">Introduction to Python programming language fundamentals.</p>
-                <a href="#" class="certificate-link">
-                    <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-        
 
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/dpfigma.png" alt="Figma certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Figma</h3>
+                            <span class="certificate-date">Dec 2024</span>
+                        </div>
+                        <p class="certificate-issuer">DP Education IT Campus</p>
+                        <p class="certificate-description">UI/UX design using Figma for prototypes and designs.</p>
+                        <a href="https://olympus.mygreatlearning.com/courses/12761/certificate" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
+                </div>
 
-            
-<!-- Experience Section -->
-<section id="experience" class="section reveal">
-    <div class="section-title">
-        <h2>My Experience</h2>
-    </div>
-    <div class="experience-container">
-        <div class="glass-card experience-card">
-            <div class="experience-image">
-                <img src="images/dialog.png" alt="Company Name">
-            </div>
-            <div class="experience-content">
-                <h3>Coordinator – BSS & Fintech Operations</h3>
-                <span class="experience-date">Aug 2025 -  Present</span>
-                <p class="experience-company"> Dialog Axiata PLC – Colombo, Sri Lanka </p>
-                <ul class="experience-details">
-                    <li>Coordinating Business Support Systems (BSS) and Fintech operations to ensure smooth service
- delivery.  </li>
-                    <li>Supporting digital financial services by monitoring operations and troubleshooting issues.</li>
-                    <li>  Collaborating with cross-functional teams to optimize workflow efficiency.</li>
-                    <li> Preparing reports, documentation, and operational updates for management.</li>
-                </ul>
-            </div>
-        </div>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/ui.png" alt="UI/UX Beginner certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">UI/UX Beginner</h3>
+                            <span class="certificate-date">Nov 2024</span>
+                        </div>
+                        <p class="certificate-issuer">Great Learning</p>
+                        <p class="certificate-description">Introduction to user interface and user experience design principles.</p>
+                        <a href="https://olympus.mygreatlearning.com/courses/55928/certificate" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
+                </div>
 
-        <div class="glass-card experience-card">
-            <div class="experience-image">
-                <img src="images/tel.jpg" alt="Company Name">
-            </div>
-            <div class="experience-content">
-                <h3>Intern Quality Assurance Engineer</h3>
-                <span class="experience-date">Jan 2025 - Jul 2025</span>
-                <p class="experience-company">Sri Lanka Telecome – Colombo, Sri Lanka </p>
-                <ul class="experience-details">
-                    <li>Worked on Debt Recovery System (DRS)  project performing test case writing, API testing, UI testing and
- performance testing using tools like Rest Assured, Postman, Selenium,Playwright, Browser Stack , OWASP ZAP, JIRA  and JMeter to ensure software
- quality and reliability . </li>
-                    <li>Worked as technical supporter in BOC Panadura City Branch (2025/02/27- 2025/03/05) under
- Queue Management System project </li>
-                    <li>  Collaborated with developers to resolve issues of MYSLT APP website and improve performance </li>
-                    
-                </ul>
-            </div>
-        </div>
-        
-        
-        </div>
-    </div>
-</section>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/mora.png" alt="Web Design for Beginners certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Web Design for Beginners</h3>
+                            <span class="certificate-date">Nov 2023</span>
+                        </div>
+                        <p class="certificate-issuer">University of Moratuwa</p>
+                        <p class="certificate-description">Fundamentals of web design including HTML, CSS and basic principles.</p>
+                    </div>
+                </div>
 
-<!-- Education Section - Ladder View -->
-<section id="education" class="section reveal">
-    <div class="section-title">
-        <h2>Academic Journey</h2>
-    </div>
-    
-    <div class="ladder-container">
-        <!-- Ladder Side Rails -->
-        <div class="ladder-rail left-rail"></div>
-        <div class="ladder-rail right-rail"></div>
-        
-        <!-- Ladder Rungs -->
-        <div class="ladder-rung current">
-            <div class="rung-date">2022 - Present</div>
-            <div class="rung-content glass-card">
-                <div class="rung-icon"><i class="fas fa-graduation-cap"></i></div>
-                <div class="rung-details">
-                    <h3>BSc (Hons) Information Technology</h3>
-                    <p class="institution">Sri Lanka Institute of Information Technology</p>
-                    <p class="faculty">Faculty of Computing</p>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/python.png" alt="Python for Beginners certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Python for Beginners</h3>
+                            <span class="certificate-date">Dec 2024</span>
+                        </div>
+                        <p class="certificate-issuer">University of Moratuwa</p>
+                        <p class="certificate-description">Introduction to Python programming language fundamentals.</p>
+                    </div>
                 </div>
-            </div>
-        </div>
 
-        <div class="ladder-rung">
-            <div class="rung-date">2022-2023</div>
-            <div class="rung-content glass-card">
-                <div class="rung-icon"><i class="fas fa-award"></i></div>
-                <div class="rung-details">
-                    <h3>Higher Diploma In Information Technology</h3>
-                    <p class="institution">Sri Lanka Institute of Information Technology</p>
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/mern.png" alt="Introduction to MERN certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Introduction to MERN</h3>
+                            <span class="certificate-date">Dec 2023</span>
+                        </div>
+                        <p class="certificate-issuer">Simplilearn</p>
+                        <p class="certificate-description">Introduction to the MongoDB, Express, React and Node.js stack.</p>
+                        <a href="https://simpli-web.app.link/e/ku4tqhr2fPb" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
                 </div>
-            </div>
-        </div>
-        
-        <div class="ladder-rung">
-            <div class="rung-date">2022</div>
-            <div class="rung-content glass-card">
-                <div class="rung-icon"><i class="fas fa-certificate"></i></div>
-                <div class="rung-details">
-                    <h3>Professional Certificate English & IT</h3>
-                    <p class="institution">Aquinas College of Higher Studies</p>
-                </div>
-            </div>
-        </div>
-        
-        <div class="ladder-rung">
-            <div class="rung-date">2022</div>
-            <div class="rung-content glass-card">
-                <div class="rung-icon"><i class="fas fa-award"></i></div>
-                <div class="rung-details">
-                    <h3>Professional Certificate in Marketing</h3>
-                    <p class="institution">Sri Lanka Institute of Marketing</p>
-                </div>
-            </div>
-        </div>
-        
-        <div class="ladder-rung">
-            <div class="rung-date">2019-2021</div>
-            <div class="rung-content glass-card">
-                <div class="rung-icon"><i class="fas fa-flask"></i></div>
-                <div class="rung-details">
-                    <h3>G.C.E. Advanced Level</h3>
-                    <p class="institution">Panadura Balika Vidyalaya</p>
-                    <p class="stream">Commerce Stream</p>
-                </div>
-            </div>
-        </div>
-        
-        <div class="ladder-rung foundation">
-            <div class="rung-date">2010-2018</div>
-            <div class="rung-content glass-card">
-                <div class="rung-icon"><i class="fas fa-school"></i></div>
-                <div class="rung-details">
-                    <h3>G.C.E. Ordinary Level</h3>
-                    <p class="institution">Sri Sumangala Balika Maha Vidyalaya</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 
+                <div class="glass-card certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/java.png" alt="Java Programming certificate" class="certificate-img" loading="lazy">
+                    </div>
+                    <div class="certificate-content">
+                        <div class="certificate-header">
+                            <h3 class="certificate-title">Java Programming</h3>
+                            <span class="certificate-date">Nov 2024</span>
+                        </div>
+                        <p class="certificate-issuer">Great Learning</p>
+                        <p class="certificate-description">Comprehensive Java programming course covering OOP concepts.</p>
+                        <a href="https://olympus.mygreatlearning.com/courses/12385/certificate" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-alt reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Experience</h2>
+            </div>
+            <div class="experience-container">
+
+                <!-- NEW role -->
+                <div class="glass-card experience-card">
+                    <div class="experience-image">
+                        <img src="images/dialog.png" alt="Dialog Axiata logo">
+                    </div>
+                    <div class="experience-content">
+                        <h3>Customer Support Executive – BSS &amp; Fintech Operations</h3>
+                        <p class="experience-company">Dialog Axiata PLC (outsourced via Inova IT Systems), Colombo, Sri Lanka</p>
+                        <span class="experience-date">Nov 2025 – Present <span class="badge-current">Current</span></span>
+                        <ul class="experience-details">
+                            <li>Monitor provisioning, OCS and RBM servers on Linux/UNIX platforms, proactively detecting and addressing system issues to maintain service availability and system health.</li>
+                            <li>Troubleshoot technical issues for GSM, fixed-line, corporate numbers and Dialog TV (DTV) provisioning, resolving them within SLA timeframes.</li>
+                            <li>Clear failed commands for GSM, fixed and DTV services to ensure uninterrupted service delivery.</li>
+                            <li>Identify root causes of recurring incidents and collaborate with the development team to implement permanent solutions.</li>
+                            <li>Contribute to CBS migration project activities, performing issue analysis, transaction validation and operational coordination.</li>
+                            <li>Manage and resolve service tickets in Jira to ensure timely issue resolution and operational efficiency.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="glass-card experience-card">
+                    <div class="experience-image">
+                        <img src="images/dialog.png" alt="Dialog Axiata logo">
+                    </div>
+                    <div class="experience-content">
+                        <h3>Coordinator – BSS &amp; Fintech Operations</h3>
+                        <p class="experience-company">Dialog Axiata PLC (outsourced via First Choice (Pvt) Ltd), Colombo, Sri Lanka</p>
+                        <span class="experience-date">Aug 2025 – Nov 2025</span>
+                        <ul class="experience-details">
+                            <li>Coordinated BSS and fintech operations to support smooth service delivery.</li>
+                            <li>Monitored operations and troubleshot issues to support digital financial services.</li>
+                            <li>Collaborated with cross-functional teams to improve workflow efficiency.</li>
+                            <li>Prepared reports, documentation and operational updates for management.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="glass-card experience-card">
+                    <div class="experience-image">
+                        <img src="images/tel.jpg" alt="Sri Lanka Telecom logo">
+                    </div>
+                    <div class="experience-content">
+                        <h3>Intern Software Quality Assurance Engineer</h3>
+                        <p class="experience-company">Sri Lanka Telecom, Colombo, Sri Lanka</p>
+                        <span class="experience-date">Feb 2025 – Jul 2025</span>
+                        <ul class="experience-details">
+                            <li>Tested the Debt Recovery System (DRS), writing test cases and performing API, UI and performance testing with Rest Assured, Postman, Selenium, Playwright, Appium and JMeter.</li>
+                            <li>Collaborated with developers to resolve issues and improve performance of the MYSLT App website.</li>
+                            <li>Provided on-site technical support at BOC Panadura City Branch (27 Feb – 5 Mar 2025) for the Queue Management System project.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section (ladder view) -->
+    <section id="education" class="section reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Academic Journey</h2>
+            </div>
+
+            <div class="ladder-container">
+                <div class="ladder-rail left-rail"></div>
+                <div class="ladder-rail right-rail"></div>
+
+                <div class="ladder-rung current">
+                    <div class="rung-date">Feb 2023 - Nov 2026</div>
+                    <div class="rung-content glass-card">
+                        <div class="rung-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="rung-details">
+                            <h3>B.Sc. (Hons) in Information Technology (Final Year)</h3>
+                            <p class="institution">Sri Lanka Institute of Information Technology, Malabe</p>
+                            <p class="faculty">Faculty of Computing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ladder-rung">
+                    <div class="rung-date">Feb 2023 - 2024</div>
+                    <div class="rung-content glass-card">
+                        <div class="rung-icon"><i class="fas fa-award"></i></div>
+                        <div class="rung-details">
+                            <h3>Higher Diploma in Information Technology</h3>
+                            <p class="institution">Sri Lanka Institute of Information Technology, Malabe</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ladder-rung">
+                    <div class="rung-date">Mar 2022 - Jul 2022</div>
+                    <div class="rung-content glass-card">
+                        <div class="rung-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="rung-details">
+                            <h3>Professional Certificate in English &amp; IT</h3>
+                            <p class="institution">Aquinas College of Higher Studies, Colombo 08</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ladder-rung">
+                    <div class="rung-date">Mar 2022 - Jul 2022</div>
+                    <div class="rung-content glass-card">
+                        <div class="rung-icon"><i class="fas fa-award"></i></div>
+                        <div class="rung-details">
+                            <h3>Professional Certificate in Marketing</h3>
+                            <p class="institution">Sri Lanka Institute of Marketing, Colombo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ladder-rung">
+                    <div class="rung-date">2019 - 2021</div>
+                    <div class="rung-content glass-card">
+                        <div class="rung-icon"><i class="fas fa-book-open"></i></div>
+                        <div class="rung-details">
+                            <h3>G.C.E. Advanced Level</h3>
+                            <p class="institution">Panadura Balika Vidyalaya, Panadura</p>
+                            <p class="stream">Commerce Stream</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ladder-rung foundation">
+                    <div class="rung-date">2010 - 2018</div>
+                    <div class="rung-content glass-card">
+                        <div class="rung-icon"><i class="fas fa-school"></i></div>
+                        <div class="rung-details">
+                            <h3>G.C.E. Ordinary Level</h3>
+                            <p class="institution">Sri Sumangala Balika Maha Vidyalaya, Panadura</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section reveal">
-        <div class="section-title">
-            <h2>Contact Me</h2>
-        </div>
-        <div class="contact-container">
-            <div class="contact-info glass-card">
-                <h3>Get in Touch</h3>
-                <p>Feel free to reach out to me for any questions or opportunities. I'll get back to you as soon as possible.</p>
-                
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h4>Email</h4>
-                            <a href="mailto:pasindyachavindi13@gmail.com">pasindyachavindi13@gmail.com</a>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h4>Phone</h4>
-                            <a href="tel:+94712174880">0712174880</a>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h4>Location</h4>
-                            <p>No.08.Pubudupura, Bandaragama, Sri Lanka</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <h4 style="margin-top: 2rem;">Follow Me</h4>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/pasindya-chavindee-00342223a/" target="_blank">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://github.com/Pasindya" target="_blank" rel="noopener noreferrer">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    
-                  
-                </div>
+    <section id="contact" class="section section-alt reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Me</h2>
             </div>
-            
-            <section id="contact">
+            <div class="contact-container">
+                <div class="contact-info glass-card">
+                    <h3>Get in Touch</h3>
+                    <p>Feel free to reach out to me for any questions or opportunities. I'll get back to you as soon as possible.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:pasindyachavindi13@gmail.com">pasindyachavindi13@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+94712174880">0712174880</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Bandaragama, Sri Lanka</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h4 class="follow-title">Follow Me</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/pasindya-chavindee-00342223a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Pasindya" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
                 <div class="contact-form glass-card">
                     <form id="contactForm">
                         <div class="form-group">
                             <label for="name">Your Name</label>
                             <input type="text" id="name" name="from_name" required>
                         </div>
-                        
                         <div class="form-group">
                             <label for="email">Your Email</label>
                             <input type="email" id="email" name="reply_to" required>
                         </div>
-                        
                         <div class="form-group">
                             <label for="subject">Subject</label>
                             <input type="text" id="subject" name="subject" required>
                         </div>
-                        
                         <div class="form-group">
                             <label for="message">Message</label>
                             <textarea id="message" name="message" required></textarea>
                         </div>
-                        
                         <button type="submit" class="btn btn-primary" style="width: 100%;">
                             <i class="fas fa-paper-plane"></i> <span class="btn-text">Send Message</span>
                             <span class="btn-loader" style="display: none;"><i class="fas fa-spinner fa-spin"></i></span>
                         </button>
+                        <p class="form-status" id="formStatus" role="status"></p>
                     </form>
                 </div>
-            </section>
-        </section>
-        <!-- Footer -->
-        <footer>
-            <div class="footer-content">
-                <a href="#" class="logo" style="color: white; font-size: 1.5rem;">
-                    <i class="fas fa-code"></i> Pasindya Chavindee
-                </a>
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#certificates">Certificates</a>
-                    <a href="#experience">Experience</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <p class="copyright">© 2024 Pasindya Chavindee. All rights reserved.</p>
             </div>
-        </footer>
-    
-        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        </div>
+    </section>
+    </main>
 
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <a href="#home" class="logo" style="color: #fff; font-size: 1.5rem;">
+                <i class="fas fa-code" style="color: #fff;"></i> Pasindya Chavindee
+            </a>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p class="copyright">&copy; 2026 Pasindya Chavindee. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/dist/email.min.js"></script>
     <script>
-        // Mobile menu toggle
-        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-        const navLinks = document.querySelector('.nav-links');
-        
-        mobileMenuBtn.addEventListener('click', () => {
-            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
-        });
-        
-        // Close mobile menu when clicking on a link
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                if (window.innerWidth <= 768) {
-                    navLinks.style.display = 'none';
+        // ---------- Mobile menu ----------
+        const menuBtn = document.getElementById('menuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('navOverlay');
+
+        function setMenu(open) {
+            navLinks.classList.toggle('active', open);
+            overlay.classList.toggle('active', open);
+            menuBtn.setAttribute('aria-expanded', open);
+            document.body.style.overflow = open ? 'hidden' : '';
+        }
+        menuBtn.addEventListener('click', () => setMenu(!navLinks.classList.contains('active')));
+        overlay.addEventListener('click', () => setMenu(false));
+        navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+        window.addEventListener('resize', () => { if (window.innerWidth > 768) setMenu(false); });
+
+        // ---------- Header shadow + reveal on scroll ----------
+        function onScroll() {
+            document.querySelector('header').classList.toggle('scrolled', window.scrollY > 50);
+            document.querySelectorAll('.reveal').forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight - 100) el.classList.add('active');
+            });
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('load', onScroll);
+        onScroll();
+
+        // ---------- Highlight the current section in the nav ----------
+        const navAnchors = [...navLinks.querySelectorAll('a')];
+        const spy = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
                 }
             });
-        });
-        
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-        
-        // Responsive adjustments
-        function handleResize() {
-            if (window.innerWidth > 768) {
-                navLinks.style.display = 'flex';
-            } else {
-                navLinks.style.display = 'none';
-            }
-        }
-        
-        window.addEventListener('resize', handleResize);
-        handleResize();
-        
-        // EmailJS Form Submission
-        (function() {
-            // Load EmailJS SDK
-            const emailjsScript = document.createElement('script');
-            emailjsScript.src = 'https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/dist/email.min.js';
-            emailjsScript.onload = function() {
-                // Initialize EmailJS with your user ID
-                emailjs.init('d5LHyX-pkeNnr-syf');
-                
-                const contactForm = document.getElementById('contactForm');
-                if (contactForm) {
-                    const submitBtn = contactForm.querySelector('button[type="submit"]');
-                    const btnText = submitBtn.querySelector('.btn-text');
-                    const btnLoader = submitBtn.querySelector('.btn-loader');
-                    const paperPlaneIcon = submitBtn.querySelector('.fa-paper-plane');
-                    
-                    contactForm.addEventListener('submit', function(e) {
-                        e.preventDefault();
-                        
-                        // Show loading state
-                        if (paperPlaneIcon) paperPlaneIcon.style.display = 'none';
-                        if (btnText) btnText.style.display = 'none';
-                        if (btnLoader) btnLoader.style.display = 'inline-block';
-                        submitBtn.disabled = true;
-                        
-                        emailjs.sendForm('service_p8qnjyc', 'template_bx6cp78', contactForm)
-                            .then(
-                                (result) => {
-                                    console.log(result.text);
-                                    alert('Message sent successfully!');
-                                    contactForm.reset();
-                                    window.location.reload();
-                                },
-                                (error) => {
-                                    console.log(error.text);
-                                    alert('Failed to send message. Please try again later.');
-                                }
-                            )
-                            .finally(() => {
-                                // Reset button state
-                                if (paperPlaneIcon) paperPlaneIcon.style.display = 'inline-block';
-                                if (btnText) btnText.style.display = 'inline-block';
-                                if (btnLoader) btnLoader.style.display = 'none';
-                                submitBtn.disabled = false;
-                            });
-                    });
-                }
-            };
-            document.head.appendChild(emailjsScript);
-        })();
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        navAnchors.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
 
-        window.addEventListener('scroll', reveal);
-        function reveal() {
-            var reveals = document.querySelectorAll('.reveal');
-            for(var i = 0; i < reveals.length; i++) {
-                var windowheight = window.innerHeight;
-                var revealtop = reveals[i].getBoundingClientRect().top;
-                var revealpoint = 150;
-                if(revealtop < windowheight - revealpoint) {
-                    reveals[i].classList.add('active');
-                }
-            }
-        }
-        // Trigger reveal on page load
-        window.addEventListener('load', reveal);
-
-        // Header scroll effect
-        window.addEventListener('scroll', function() {
-            const header = document.querySelector('header');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-
-        // Typing animation for dynamic text
+        // ---------- Typing animation ----------
         const dynamicText = document.querySelector('.dynamic-text');
-        const roles = ['Intern QA Engineer', 'MERN Stack Developer', 'Mobile Developer', 'UI/UX Designer'];
-        let roleIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-        let typingDelay = 200;
+        const roles = ['Software QA & Test Automation', 'BSS & Fintech Operations', 'MERN Stack Developer', 'Mobile Developer'];
+        let roleIndex = 0, charIndex = 0, isDeleting = false;
 
         function typeEffect() {
-            const currentRole = roles[roleIndex];
-            
-            if (isDeleting) {
-                dynamicText.textContent = currentRole.substring(0, charIndex - 1);
-                charIndex--;
-                typingDelay = 100;
-            } else {
-                dynamicText.textContent = currentRole.substring(0, charIndex + 1);
-                charIndex++;
-                typingDelay = 200;
+            const current = roles[roleIndex];
+            charIndex += isDeleting ? -1 : 1;
+            dynamicText.textContent = current.substring(0, charIndex);
+            let delay = isDeleting ? 45 : 90;
+            if (!isDeleting && charIndex === current.length) { isDeleting = true; delay = 1800; }
+            else if (isDeleting && charIndex === 0) { isDeleting = false; roleIndex = (roleIndex + 1) % roles.length; delay = 400; }
+            setTimeout(typeEffect, delay);
+        }
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            dynamicText.textContent = roles[0];
+        } else {
+            typeEffect();
+        }
+
+        // ---------- Contact form (EmailJS) ----------
+        if (window.emailjs) { emailjs.init('d5LHyX-pkeNnr-syf'); }
+        const form = document.getElementById('contactForm');
+        const statusEl = document.getElementById('formStatus');
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const btnText = submitBtn.querySelector('.btn-text');
+        const btnLoader = submitBtn.querySelector('.btn-loader');
+        const planeIcon = submitBtn.querySelector('.fa-paper-plane');
+
+        function setLoading(on) {
+            planeIcon.style.display = on ? 'none' : 'inline-block';
+            btnText.style.display = on ? 'none' : 'inline-block';
+            btnLoader.style.display = on ? 'inline-block' : 'none';
+            submitBtn.disabled = on;
+        }
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            statusEl.className = 'form-status';
+            statusEl.textContent = '';
+            if (!window.emailjs) {
+                statusEl.classList.add('err');
+                statusEl.textContent = 'The message service did not load. Please email me directly.';
+                return;
             }
-
-            if (!isDeleting && charIndex === currentRole.length) {
-                isDeleting = true;
-                typingDelay = 2000; // Pause at end
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                roleIndex = (roleIndex + 1) % roles.length;
-                typingDelay = 500; // Pause before typing next role
-            }
-
-            setTimeout(typeEffect, typingDelay);
-        }
-
-        // Start typing animation when page loads
-        window.addEventListener('load', typeEffect);
-    </script>
-
-    <style>
-        /* Hero Section Styles */
-        .hero {
-            min-height: 100vh;
-            position: relative;
-            overflow: hidden;
-            padding: 2rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-        }
-
-        .hero-content {
-            max-width: 1200px;
-            width: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 4rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .hero-text-wrapper {
-            flex: 1;
-            animation: fadeInUp 1s ease-out;
-        }
-
-        .hero-greeting {
-            font-size: 1.5rem;
-            color: #2c3e50;
-            margin-bottom: 1rem;
-            font-weight: 500;
-        }
-
-        .hero-name {
-            font-size: 4rem;
-            font-weight: 700;
-            color: #2c3e50;
-            margin-bottom: 1rem;
-            line-height: 1.2;
-            background: linear-gradient(45deg, #3498db, #2ecc71);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            animation: gradientFlow 8s ease infinite;
-        }
-
-        .hero-title-wrapper {
-            margin-bottom: 1.5rem;
-        }
-
-        .hero-title {
-            font-size: 2rem;
-            color: #34495e;
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-        }
-
-        .dynamic-text {
-            color: #3498db;
-            position: relative;
-        }
-
-        .dynamic-text::after {
-            content: '|';
-            position: absolute;
-            right: -5px;
-            animation: blink 1s infinite;
-        }
-
-        .hero-description {
-            font-size: 1.1rem;
-            color: #5d6d7e;
-            margin-bottom: 2rem;
-            line-height: 1.6;
-            max-width: 600px;
-        }
-
-        .hero-btns {
-            display: flex;
-            gap: 1rem;
-            margin-bottom: 2rem;
-        }
-
-        .btn {
-            padding: 0.8rem 1.5rem;
-            border-radius: 8px;
-            font-weight: 500;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            position: relative;
-            overflow: hidden;
-            transition: all 0.3s ease;
-        }
-
-        .btn-primary {
-            background: linear-gradient(45deg, #3498db, #2ecc71);
-            color: #fff;
-            border: none;
-        }
-
-        .btn-outline {
-            background: transparent;
-            border: 2px solid #3498db;
-            color: #3498db;
-        }
-
-        .btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.2);
-        }
-
-        .hero-social {
-            display: flex;
-            gap: 1rem;
-        }
-
-        .social-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 8px;
-            background: #f8f9fa;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #3498db;
-            transition: all 0.3s ease;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-        }
-
-        .social-icon:hover {
-            background: #3498db;
-            color: #fff;
-            transform: translateY(-3px);
-        }
-
-        .hero-image-wrapper {
-            flex: 1;
-            position: relative;
-            animation: fadeInRight 1s ease-out;
-        }
-
-        .hero-image {
-            position: relative;
-            width: 400px;
-            height: 400px;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            border: none;
-        }
-
-        .hero-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .floating-elements {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            top: 0;
-            left: 0;
-        }
-
-        .floating-element {
-            position: absolute;
-            width: 50px;
-            height: 50px;
-            background: #fff;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #3498db;
-            font-size: 1.5rem;
-            animation: floatElement 6s infinite;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-        }
-
-        .tech-icon:nth-child(1) { top: 20%; left: -20px; animation-delay: 0s; }
-        .tech-icon:nth-child(2) { top: 50%; right: -20px; animation-delay: 2s; }
-        .tech-icon:nth-child(3) { bottom: 20%; left: 20%; animation-delay: 4s; }
-        .tech-icon:nth-child(4) { top: 30%; right: 30%; animation-delay: 6s; }
-
-        .scroll-indicator {
-            position: absolute;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 1rem;
-            animation: fadeInUp 1s ease-out;
-        }
-
-        .mouse {
-            width: 30px;
-            height: 50px;
-            border: 2px solid #3498db;
-            border-radius: 15px;
-            position: relative;
-        }
-
-        .wheel {
-            width: 4px;
-            height: 8px;
-            background: #3498db;
-            border-radius: 2px;
-            position: absolute;
-            top: 8px;
-            left: 50%;
-            transform: translateX(-50%);
-            animation: scroll 2s infinite;
-        }
-
-        .arrow {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 5px;
-        }
-
-        .arrow span {
-            width: 10px;
-            height: 10px;
-            border-right: 2px solid #3498db;
-            border-bottom: 2px solid #3498db;
-            transform: rotate(45deg);
-            animation: arrowDown 2s infinite;
-        }
-
-        .arrow span:nth-child(2) { animation-delay: 0.2s; }
-        .arrow span:nth-child(3) { animation-delay: 0.4s; }
-
-        @keyframes floatElement {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-
-        @keyframes scroll {
-            0% { opacity: 1; transform: translateX(-50%) translateY(0); }
-            100% { opacity: 0; transform: translateX(-50%) translateY(20px); }
-        }
-
-        @keyframes arrowDown {
-            0% { opacity: 0; transform: rotate(45deg) translate(-5px, -5px); }
-            50% { opacity: 1; }
-            100% { opacity: 0; transform: rotate(45deg) translate(5px, 5px); }
-        }
-
-        @keyframes gradientFlow {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        @keyframes blink {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0; }
-        }
-
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @keyframes fadeInRight {
-            from { opacity: 0; transform: translateX(20px); }
-            to { opacity: 1; transform: translateX(0); }
-        }
-
-        /* Responsive Design */
-        @media (max-width: 1024px) {
-            .hero-content {
-                flex-direction: column;
-                text-align: center;
-                gap: 2rem;
-            }
-
-            .hero-description {
-                margin: 0 auto 2rem;
-            }
-
-            .hero-btns {
-                justify-content: center;
-            }
-
-            .hero-social {
-                justify-content: center;
-            }
-
-            .hero-image {
-                width: 300px;
-                height: 300px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .hero-name {
-                font-size: 3rem;
-            }
-
-            .hero-title {
-                font-size: 1.5rem;
-                flex-direction: column;
-                gap: 0.5rem;
-            }
-
-            .hero-image {
-                width: 250px;
-                height: 250px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .hero {
-                padding: 1rem;
-            }
-
-            .hero-name {
-                font-size: 2.5rem;
-            }
-
-            .hero-btns {
-                flex-direction: column;
-            }
-
-            .hero-image {
-                width: 200px;
-                height: 200px;
-            }
-        }
-
-        /* Projects Section Styles */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-            padding: 1rem;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .project-link {
-            text-decoration: none;
-            color: inherit;
-            display: block;
-            transition: transform 0.3s ease;
-            height: 100%;
-        }
-
-        .project-link:hover {
-            transform: translateY(-5px);
-        }
-
-        .project-card {
-            background: #fff;
-            border-radius: 12px;
-            overflow: hidden;
-            transition: all 0.3s ease;
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e9ecef;
-        }
-
-        .project-card:hover {
-            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.1);
-        }
-
-        .project-image {
-            position: relative;
-            width: 100%;
-            padding-top: 56.25%; /* 16:9 Aspect Ratio */
-            overflow: hidden;
-        }
-
-        .project-image img {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.3s ease;
-        }
-
-        .project-card:hover .project-image img {
-            transform: scale(1.05);
-        }
-
-        .project-content {
-            padding: 1.25rem;
-            flex-grow: 1;
-            display: flex;
-            flex-direction: column;
-            background: #fff;
-        }
-
-        .project-content h3 {
-            color: #2c3e50;
-            font-size: 1.2rem;
-            margin-bottom: 0.5rem;
-            font-weight: 600;
-            line-height: 1.4;
-        }
-
-        .project-date {
-            color: #3498db;
-            font-size: 0.85rem;
-            font-weight: 500;
-            margin-bottom: 0.75rem;
-            display: block;
-        }
-
-        .project-content p {
-            color: #5d6d7e;
-            font-size: 0.9rem;
-            line-height: 1.5;
-            margin-bottom: 1rem;
-            flex-grow: 1;
-        }
-
-        .project-links {
-            margin-top: auto;
-            padding-top: 0.75rem;
-            border-top: 1px solid #e9ecef;
-        }
-
-        .github-link, .figma-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: #3498db;
-            font-weight: 500;
-            font-size: 0.9rem;
-            transition: color 0.3s ease;
-            padding: 0.5rem 0;
-        }
-
-        .github-link i, .figma-link i {
-            font-size: 1.1rem;
-        }
-
-        .github-link:hover, .figma-link:hover {
-            color: #2980b9;
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 2rem;
-            padding: 0 1rem;
-        }
-
-        .section-title h2 {
-            color: #2c3e50;
-            font-size: 2rem;
-            font-weight: 700;
-            position: relative;
-            display: inline-block;
-            padding-bottom: 0.75rem;
-        }
-
-        .section-title h2::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 60px;
-            height: 3px;
-            background: linear-gradient(45deg, #3498db, #2ecc71);
-            border-radius: 2px;
-        }
-
-        /* Remove floating elements */
-        .floating-elements {
-            display: none;
-        }
-
-        /* Responsive Design for Projects */
-        @media (max-width: 1200px) {
-            .projects-grid {
-                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-                gap: 1.25rem;
-                padding: 1rem;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .projects-grid {
-                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-                gap: 1rem;
-                padding: 0.75rem;
-            }
-
-            .section-title {
-                margin-bottom: 1.5rem;
-            }
-
-            .section-title h2 {
-                font-size: 1.75rem;
-            }
-
-            .project-content {
-                padding: 1rem;
-            }
-
-            .project-content h3 {
-                font-size: 1.1rem;
-            }
-
-            .project-content p {
-                font-size: 0.85rem;
-            }
-
-            .github-link, .figma-link {
-                font-size: 0.85rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .projects-grid {
-                grid-template-columns: 1fr;
-                gap: 1rem;
-                padding: 0.5rem;
-            }
-
-            .project-card {
-                max-width: 100%;
-            }
-
-            .section-title h2 {
-                font-size: 1.5rem;
-            }
-
-            .project-content h3 {
-                font-size: 1rem;
-            }
-
-            .project-date {
-                font-size: 0.8rem;
-            }
-
-            .project-content p {
-                font-size: 0.8rem;
-                margin-bottom: 0.75rem;
-            }
-
-            .github-link, .figma-link {
-                font-size: 0.8rem;
-                padding: 0.4rem 0;
-            }
-        }
-
-        /* Add touch-friendly styles for mobile */
-        @media (hover: none) {
-            .project-link:hover {
-                transform: none;
-            }
-
-            .project-card:hover {
-                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-            }
-
-            .project-card:active {
-                transform: translateY(-2px);
-            }
-
-            .github-link:active, .figma-link:active {
-                opacity: 0.8;
-            }
-        }
-
-        /* Navigation Styles */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            z-index: 1000;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            transition: all 0.3s ease;
-        }
-
-        header.scrolled {
-            background: rgba(255, 255, 255, 0.98);
-            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
-        }
-
-        nav {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: #2c3e50;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .logo i {
-            color: #3498db;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: #2c3e50;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1rem;
-            transition: color 0.3s ease;
-            position: relative;
-        }
-
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: #3498db;
-            transition: width 0.3s ease;
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        .mobile-menu-btn {
-            display: none;
-            background: none;
-            border: none;
-            color: #2c3e50;
-            font-size: 1.5rem;
-            cursor: pointer;
-            padding: 0.5rem;
-        }
-
-        /* Footer Styles */
-        footer {
-            background: #2c3e50;
-            color: #fff;
-            padding: 3rem 2rem;
-            margin-top: 4rem;
-        }
-
-        .footer-content {
-            max-width: 1400px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 2rem;
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 2rem;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .footer-links a {
-            color: #fff;
-            text-decoration: none;
-            font-size: 1rem;
-            transition: color 0.3s ease;
-        }
-
-        .footer-links a:hover {
-            color: #3498db;
-        }
-
-        .copyright {
-            text-align: center;
-            color: #bdc3c7;
-            font-size: 0.9rem;
-        }
-
-        /* Mobile Responsive Styles */
-        @media (max-width: 768px) {
-            nav {
-                padding: 1rem;
-            }
-
-            .mobile-menu-btn {
-                display: block;
-                z-index: 1001;
-            }
-
-            .nav-links {
-                position: fixed;
-                top: 0;
-                right: -100%;
-                width: 80%;
-                max-width: 300px;
-                height: 100vh;
-                background: #fff;
-                flex-direction: column;
-                padding: 5rem 2rem 2rem;
-                gap: 1.5rem;
-                transition: right 0.3s ease;
-                box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
-            }
-
-            .nav-links.active {
-                right: 0;
-            }
-
-            .nav-links a {
-                width: 100%;
-                padding: 0.5rem 0;
-                font-size: 1.1rem;
-            }
-
-            .nav-links a::after {
-                bottom: 0;
-            }
-
-            /* Add overlay when menu is open */
-            .nav-overlay {
-                display: none;
-                position: fixed;
-                top: 0;
-                left: 0;
-                width: 100%;
-                height: 100%;
-                background: rgba(0, 0, 0, 0.5);
-                z-index: 999;
-            }
-
-            .nav-overlay.active {
-                display: block;
-            }
-
-            /* Footer Mobile Styles */
-            footer {
-                padding: 2rem 1rem;
-            }
-
-            .footer-content {
-                gap: 1.5rem;
-            }
-
-            .footer-links {
-                gap: 1rem;
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .footer-links a {
-                padding: 0.5rem 0;
-                font-size: 1rem;
-            }
-
-            .copyright {
-                font-size: 0.8rem;
-                padding: 0 1rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            nav {
-                padding: 0.75rem;
-            }
-
-            .logo {
-                font-size: 1.25rem;
-            }
-
-            .nav-links {
-                width: 100%;
-                max-width: none;
-            }
-
-            .nav-links a {
-                font-size: 1rem;
-            }
-
-            footer {
-                padding: 1.5rem 1rem;
-            }
-
-            .footer-content {
-                gap: 1rem;
-            }
-
-            .footer-links {
-                gap: 0.75rem;
-            }
-
-            .footer-links a {
-                font-size: 0.9rem;
-            }
-
-            .copyright {
-                font-size: 0.75rem;
-            }
-        }
-    </style>
-
-    <script>
-        // Update the mobile menu JavaScript
-        document.addEventListener('DOMContentLoaded', function() {
-            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-            const navLinks = document.querySelector('.nav-links');
-            const body = document.body;
-
-            // Create overlay element
-            const overlay = document.createElement('div');
-            overlay.className = 'nav-overlay';
-            body.appendChild(overlay);
-
-            function toggleMenu() {
-                navLinks.classList.toggle('active');
-                overlay.classList.toggle('active');
-                body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
-            }
-
-            mobileMenuBtn.addEventListener('click', toggleMenu);
-            overlay.addEventListener('click', toggleMenu);
-
-            // Close menu when clicking a link
-            document.querySelectorAll('.nav-links a').forEach(link => {
-                link.addEventListener('click', () => {
-                    if (navLinks.classList.contains('active')) {
-                        toggleMenu();
-                    }
-                });
-            });
-
-            // Close menu on window resize if open
-            window.addEventListener('resize', () => {
-                if (window.innerWidth > 768 && navLinks.classList.contains('active')) {
-                    toggleMenu();
-                }
-            });
+            setLoading(true);
+            emailjs.sendForm('service_p8qnjyc', 'template_bx6cp78', form)
+                .then(() => {
+                    statusEl.classList.add('ok');
+                    statusEl.textContent = 'Message sent successfully. Thank you!';
+                    form.reset();
+                }, () => {
+                    statusEl.classList.add('err');
+                    statusEl.textContent = 'Failed to send message. Please try again later or email me directly.';
+                })
+                .finally(() => setLoading(false));
         });
     </script>
 </body>
